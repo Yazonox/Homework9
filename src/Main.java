@@ -42,7 +42,7 @@ public class Main {
         float[] outputArray2 = new float[5];
 
         int indTwo = 0;
-        float koeffTwo = 0.87f;
+        float koeffTwo = 0.13f;
 
         for (int salary : inputArray2) {
             outputArray2[indTwo] = salary * koeffTwo;
@@ -92,23 +92,17 @@ public class Main {
         System.out.println("Задача 5");
 
         int[] inputArray5 = {500_000, 712_000, -3000, 55700, -30000};
-        boolean[] outputArray5 = new boolean[5];
+        int[] outputArray5 = new int[1];
 
-        int indfive = 0;
-        int profitMonth = 0;
 
         for (int profit : inputArray5) {
             if (profit > 0) {
-                outputArray5[indfive] = true;
-                profitMonth++;
-            } else {
-                outputArray5[indfive] = false;
+                outputArray5[0]++;
             }
-            indfive++;
         }
         System.out.println(Arrays.toString(inputArray5));
         System.out.println(Arrays.toString(outputArray5));
-        System.out.println(profitMonth + " месяцев были прибыльными");
+
 
     }
 
